@@ -41,6 +41,8 @@ from data_formulator.example_datasets_config import EXAMPLE_DATASETS
 import queue
 from typing import Dict, Any
 
+import utils.transport
+import utils.session
 app = Flask(__name__, static_url_path='', static_folder=os.path.join(APP_ROOT, "dist"))
 app.secret_key = secrets.token_hex(16)  # Generate a random secret key for sessions
 app.json.sort_keys = False
