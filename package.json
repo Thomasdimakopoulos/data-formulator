@@ -51,8 +51,8 @@
   },
   "scripts": {
     "lint": "eslint -c eslint.config.js src/**/*.{ts,tsx} --fix",
-    "start": "vite",
-    "build": "vite build"
+    "start": "node initiate && vite",
+    "build": "node initiate && vite build"
   },
   "browserslist": {
     "production": [
